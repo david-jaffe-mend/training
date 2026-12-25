@@ -10,7 +10,7 @@
 	<dependency>
 		<groupId>org.apache.camel</groupId>
 		<artifactId>camel-zookeeper</artifactId>
-		<version>3.18.0</version>
+		<version>4.18.6</version>
 	</dependency>
 </dependencies>
 </project>
